@@ -20,3 +20,6 @@ return <div>
   <button onClick={exportChartConfigs}>Export Charts</button>
   <GraphicWalker storeRef={gw} />
 </div>
+```
+
+Or Play with a live demo in [Code Sandbox](https://codesandbox.io/p/sandbox/beautiful-wave-3slqnf)
