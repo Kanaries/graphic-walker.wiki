@@ -34,9 +34,9 @@ const themeConfig = {
   theme="dark"
 />
 ```
-If you want to preview how your theme looks like, here is a [vega-lite theme designer](https://kanaries.net/app/theme-designer/) where you can paste your theme config json to have a preview.
+If you want to preview how your theme looks like, here is a [vega-lite theme designer](https://kanaries.net/app/theme-designer/) where you can paste your theme config json to have a preview. **Remember to only paste dark or light config at a time.**
 
-Here is an example customized theme:
+Here is an example customized theme for graphic walker designed by [Zeabur](https://zeabur.com):
 ```json
 {
     "light": {
