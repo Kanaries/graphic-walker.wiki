@@ -34,6 +34,7 @@ const themeConfig = {
   theme="dark"
 />
 ```
+If you want to preview how your theme looks like, here is a [vega-lite theme designer](https://kanaries.net/app/theme-designer/) where you can paste your theme config json to have a preview.
 
 Here is an example customized theme:
 ```json
