@@ -1,3 +1,4 @@
+## Customize Visualization Theme
 It is very common for products embedding graphic walker to use their own visualization designs: including color schemes, mark size, axis config, and value format.
 
 Graphic Walker is built based on [vega](https://github.com/vega/vega) / [vega-lite](https://github.com/vega/vega-lite), so you can use vega-lite Top-level config to customize visualizations' theme, which is basically how we build a built-in theme for graphic-walker.
@@ -179,3 +180,8 @@ Here is an example customized theme for graphic walker designed by [Zeabur](http
     }
 }
 ```
+
+## Customize UI components
+
+Now, Graphic Walker does not provide an official UI customization solution yet. But since it is built based on tailwindCSS, you can customize it with [tailwind's theme solution](https://tailwindcss.com/docs/theme)
+WIP...
