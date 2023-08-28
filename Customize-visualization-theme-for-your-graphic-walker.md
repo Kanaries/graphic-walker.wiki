@@ -184,4 +184,4 @@ Here is an example customized theme for graphic walker designed by [Zeabur](http
 ## Customize UI components
 
 Now, Graphic Walker does not provide an official UI customization solution yet. But since it is built based on tailwindCSS, you can customize it with [tailwind's theme solution](https://tailwindcss.com/docs/theme)
-WIP...
+
