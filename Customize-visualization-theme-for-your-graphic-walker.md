@@ -2,7 +2,7 @@ It is very common for products embedding graphic walker to use their own visuali
 
 Graphic Walker is built based on [vega](https://github.com/vega/vega) / [vega-lite](https://github.com/vega/vega-lite), so you can use vega-lite Top-level config to customize visualizations' theme, which is basically how we build a built-in theme for graphic-walker.
 
-> customized theme has been supported since version 0.4.9
+> customized theme has been supported since version 0.4.8, try to upgrade your pygwaler to latest: yarn install @kanaries/graphic-walker@0.4.x
 
 One key difference in structure is that graphic-walker requires you to consider visualizations' behavior in both light theme and dark theme. You need to implement an object with 
 
