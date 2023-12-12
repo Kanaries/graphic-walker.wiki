@@ -19,7 +19,7 @@ Before submitting a Pull Request (PR) to our repository, please follow these ste
 While Graphic Walker currently does not enforce a strict linting rule set, we do follow certain stylistic preferences:
 
 1. **Tab Size:** Set your tab size to 4. Yes, it's 2023 now, everyone has a wide, high-resolution screen that can display more information in a line. You don't need to use tabsize = 2 to save space on your 4k screen.
-> Every graphic walker developer has a 4k monitor for development. If you don't have one, try to become core contributor of graphic walker and we will buy you one for free.
+> If you don't have a 4k monitor, try to become core contributor of graphic-walker and we will buy you one for free.
 2. **Print Width:** printwidth > 120, same reason, please, it's 2023 now. Do not use a print width of 80 like my grandpa.
 ## Local Development
 
