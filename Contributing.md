@@ -13,14 +13,15 @@ Before submitting a Pull Request (PR) to our repository, please follow these ste
    - **Context and History:** Some issues might have a history or context that could impact how they should be addressed. Understanding this background is essential for an effective solution.
    - **Communication:** Engaging with the Kanaries team through issues allows for a more collaborative approach. It provides an opportunity to get suggestions and necessary information, potentially saving you time and effort.
    - **Discussion and Collaboration:** Developers like @observedobserver are open to discussing different approaches, and an online meeting can be arranged for more complex issues.
+3. Make sure you de-couple style / typo commits with feature/fix. "prettier" is not welcome for it may mix real fix diff and style diff and make it hard to review.
 
 ## Style Guide
 
 While Graphic Walker currently does not enforce a strict linting rule set, we do follow certain stylistic preferences:
 
 1. **Tab Size:** Set your tab size to 4. Yes, it's 2023 now, everyone has a wide, high-resolution screen that can display more information in a line. You don't need to use tabsize = 2 to save space on your 4k screen.
-> If you don't have a 4k monitor, try to become core contributor of graphic-walker and we will buy you one for free.
-2. **Print Width:** printwidth > 120, same reason, please, it's 2023 now. Do not use a print width of 80 like my grandpa.
+2. **Print Width:** printwidth > 120, same reason.
+
 ## Local Development
 
 Graphic Walker uses a yarn mono-repo structure for its organization. Here are the key components:
