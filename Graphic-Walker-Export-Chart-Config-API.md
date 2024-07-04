@@ -7,12 +7,12 @@ Now, in version 4.x, it provides a ref that allows you to get the store inside g
 ## Example of export chart's config
 ```tsx
 // in a react functional component:
-const gw = useRef<IGlobalStore | null>(null);
+const gw = useRef<VizSpecStore | null>(null);
 
 function exportChartConfigs () {
   let chartConfigList = [];
   if (gw.current) {
-    chartConfigList = gw.current.vizStore.exportViewSpec();
+    chartConfigList = gw.current.exportCode();
   }
   return chartConfigList;
 }
